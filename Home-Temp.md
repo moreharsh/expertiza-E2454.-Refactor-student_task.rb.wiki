@@ -10,11 +10,11 @@
   - 4.4 [`student_task_spec.rb`](#student_task_spec.rb)
   - 4.5 [`student_task_helper_spec.rb`](#student_task_helper_spec.rb)
 - 5 [Test Cases for StudentTask Model & Controller and helper class](#Test Cases for StudentTask Model & Controller and helper class)
-- 6 [Next Steps](#Next Steps)
+- 6 [Next Steps](#Next_Steps)
 - 7 [Team](#Team)
   - 7.1 [Mentor](#Mentor)
-  - 7.2[Team](#Team)
-- 8 [References and Relevant Links](#References and Relevant Links)
+  - 7.2 [Members](#Members)
+- 8 [References and Relevant Links](#References)
 
 
 ## Expertiza
@@ -48,13 +48,13 @@ student_task_helper.rb
 student_task_spec.rb
 student_task_helper_spec.rb
 
-### Refactoring
+## Refactoring
 
-student_task.rb
-student_task_controller.rb
-student_task_helper.rb
-student_task_spec.rb
-student_task_helper_spec.rb
+### student_task.rb
+### student_task_controller.rb
+### student_task_helper.rb
+### student_task_spec.rb
+### student_task_helper_spec.rb
 
 ### Test Cases for User Controller and child classes
 
@@ -73,7 +73,7 @@ Ammana, Sahithi
 * Koul, Anmol
 * More, Harsh
 
-## References and Relevant Links 
+## References
 * ["Expertiza"](https://expertiza.ncsu.edu/)
 * ["OSS Projects on Expertiza"](https://docs.google.com/document/d/1fB9nHsop_yptjcj3CFn80BcZjXcSDbzcWwKvBDUTVrQ/edit?tab=t.0)
 * ["Github"](https://github.com/expertiza/expertiza)
